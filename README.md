@@ -138,5 +138,3 @@ The script generates tables and figures in `outputs/`. The original dataset and 
 ## Author and Acknowledgments
 
 **Irene Hsueh**
-
-Developed as an extension of an MGT153 course exercise. AI-assisted tools were used during development and documentation. The source dataset is not redistributed; course materials and derived outputs remain subject to applicable permissions.
