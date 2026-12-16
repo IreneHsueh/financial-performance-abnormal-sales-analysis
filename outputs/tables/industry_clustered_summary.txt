@@ -1,0 +1,38 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:           Scaled_Sales   R-squared:                       0.808
+Model:                            OLS   Adj. R-squared:                  0.808
+Method:                 Least Squares   F-statistic:                     241.0
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           9.89e-51
+Time:                        16:07:43   Log-Likelihood:                -5936.3
+No. Observations:               14367   AIC:                         1.190e+04
+Df Residuals:                   14354   BIC:                         1.200e+04
+Df Model:                          12                                         
+Covariance Type:              cluster                                         
+=====================================================================================
+                        coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------------
+Intercept             0.1337      0.034      3.885      0.000       0.065       0.202
+Scaled_prevSales      0.7285      0.101      7.184      0.000       0.526       0.931
+Scaled_Emp            0.3182      0.316      1.007      0.318      -0.313       0.949
+Scaled_EmpChange     -2.6460      1.106     -2.393      0.019      -4.852      -0.440
+Scaled_COGS           0.1151      0.088      1.302      0.197      -0.061       0.291
+Scaled_COGSChange    -0.0554      0.067     -0.828      0.410      -0.189       0.078
+Scaled_Rec            0.2707      0.182      1.490      0.141      -0.092       0.633
+Scaled_RecChange     -0.2454      0.179     -1.372      0.174      -0.602       0.111
+Scaled_XOPR          -0.0320      0.019     -1.728      0.088      -0.069       0.005
+Scaled_XOPRChange     0.0041      0.014      0.289      0.773      -0.024       0.032
+Scaled_AP            -0.0526      0.100     -0.526      0.601      -0.252       0.147
+Scaled_APChange       0.0522      0.100      0.523      0.603      -0.147       0.251
+BookToMarket      -6.281e-06    2.5e-06     -2.514      0.014   -1.13e-05    -1.3e-06
+==============================================================================
+Omnibus:                    19984.720   Durbin-Watson:                   1.944
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):         64206466.082
+Skew:                          -7.182   Prob(JB):                         0.00
+Kurtosis:                     330.185   Cond. No.                     1.11e+04
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (CRV1)
+[2] The condition number is large, 1.11e+04. This might indicate that there are
+strong multicollinearity or other numerical problems.

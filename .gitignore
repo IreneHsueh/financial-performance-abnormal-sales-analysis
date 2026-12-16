@@ -1,0 +1,6 @@
+data/*.csv
+outputs/tables/firm_year_abnormal_sales_LOCAL_ONLY.csv
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
