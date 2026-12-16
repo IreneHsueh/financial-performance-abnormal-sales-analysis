@@ -56,4 +56,5 @@ The script writes tables and figures to `outputs/`. A row-level firm-year output
 - The original CSV is not included. Confirm redistribution permissions before publishing source data.
 
 ## Author
-Add your name and project date.
+Irene Hsueh
+
